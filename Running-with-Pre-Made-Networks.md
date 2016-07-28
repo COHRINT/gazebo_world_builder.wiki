@@ -1,6 +1,6 @@
 Files that must be moved:  
-* From models/fast_empty_world/fast_empty_world.launch to WILL COMPLETE  
-* From models/fast_empty_world/fast_empty.world to WILL COMPLETE  
+* From models/fast_empty_world/fast_empty_world.launch to /opt/ros/jade/share/gazebo_ros/launch/  
+* From models/fast_empty_world/fast_empty.world to /usr/share/gazebo-5.0/worlds/  
 * All folders from models/include_models to /home/{user}/.gazebo/models
 
 To Run full Simulation:  
