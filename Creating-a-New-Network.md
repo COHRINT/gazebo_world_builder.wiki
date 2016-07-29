@@ -1,5 +1,5 @@
 In COHRINT/self_confidence repo  
-* Create new road network in Road_Network_POMDPX/pre_defined_road_nets.py using NetworkX and choose features of the nodes  
+* Create new road network in Road_Network_POMDPX/pre_defined_road_nets.py by adding a new function that uses NetworkX and then choose node types
 * Then run roadnet_OG_gen.py also in the Road_Network_POMDPX folder with the arguments: {Name of new road network} {resolution (100 is a good one)}  
     This generates the .pbm map image for the map server, the .png for the gazebo layout, and the .json used to place and determine the type of node  
   
